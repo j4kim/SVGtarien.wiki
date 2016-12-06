@@ -6,7 +6,7 @@ Réaliser un petit compilateur permettant de réaliser facilement et rapidement 
 # Fonctionnalités
 
 ## Fonctionnalités de base
-* Pouvoir décrire toutes les formes principales ( rectangle, cercle, ligne, ellipse, texte)
+* Pouvoir décrire toutes les formes principales (rectangle, cercle, ligne, ellipse, texte)
 * Changer les couleurs de fond et de contour
 * Pouvoir modifier la largeur des contours
 * Gestion de variables typées (text, int, float)
@@ -17,3 +17,4 @@ Réaliser un petit compilateur permettant de réaliser facilement et rapidement 
 * Possibilité d'utiliser les fonctions mathématiques de Python (cosinus, sinus, pi, etc...)
 * Gestion des formes avancées (polygon, polyline, path)
 * Utilisation des filtres SVG (flou, dégradé, etc...)
+* Boucle for
