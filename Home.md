@@ -18,3 +18,4 @@ Réaliser un petit compilateur permettant de réaliser facilement et rapidement 
 * Gestion des formes avancées (polygon, polyline, path)
 * Utilisation des filtres SVG (flou, dégradé, etc...)
 * Boucle for
+* Conditions if... else
