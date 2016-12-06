@@ -7,7 +7,7 @@ Réaliser un petit compilateur permettant de réaliser facilement et rapidement 
 
 ## Fonctionnalités de base
 * Pouvoir décrire toutes les formes principales ( rectangle, cercle, ligne, ellipse, texte)
-* Changer les couleurs de fond et contour
+* Changer les couleurs de fond et de contour
 * Pouvoir modifier la largeur des contours
 * Gestion de variables typées (text, int, float)
 * Gestion de la boucle while
