@@ -13,6 +13,7 @@ Réaliser un petit compilateur permettant de réaliser facilement et rapidement 
 * Gestion de la boucle while
 
 ## Fonctionnalités avancées
+* Création de listes et accès à un élément par index `pos($listX[$i], $listY[$i])` 
 * Gestion des fonctions
 * Possibilité d'utiliser les fonctions mathématiques de Python (cosinus, sinus, pi, etc...)
 * Gestion des formes avancées (polygon, polyline, path)
